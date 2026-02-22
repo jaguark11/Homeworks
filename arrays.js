@@ -1,4 +1,4 @@
-﻿// === TAREA 01: FUNCIONES DE ARRAY ===
+
 
 let rutina = ['Pecho', 'Espalda'];
 
@@ -19,14 +19,14 @@ let ejercicios = ['Dominadas', 'Remo', 'Curl Biceps'];
 const tieneRemo = ejercicios.includes('Remo'); // includes: Retorna booleano
 const buscarCurl = ejercicios.find(e => e.startsWith('Curl')); // find: Retorna el primer match
 const indiceRemo = ejercicios.indexOf('Remo'); // indexOf: Retorna la posición
-ejercicios.sort(); // sort: Ordena alfabéticamente
-ejercicios.reverse(); // reverse: Invierte el orden
+ejercicios.sort(); 
+ejercicios.reverse(); 
 
-// 4. Modificación Avanzada
-ejercicios.splice(1, 1, 'Press Militar'); // splice: Elimina/Reemplaza elementos en posición específica
-const ejerciciosCore = ejercicios.slice(0, 2); // slice: Extrae una porción sin modificar el original
 
-// 5. Recorrido
-ejercicios.forEach(ejercicio => console.log('Hoy toca:', ejercicio)); // forEach: Itera sin retornar
+ejercicios.splice(1, 1, 'Press Militar'); 
+const ejerciciosCore = ejercicios.slice(0, 2); 
+
+
+ejercicios.forEach(ejercicio => console.log('Hoy toca:', ejercicio)); 
 
 console.log('Resultados:', { rutina, pesosLbs, pesosPesados, pesoTotalLifted, ejerciciosCore });
